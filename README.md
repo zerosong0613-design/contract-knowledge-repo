@@ -1,11 +1,13 @@
 # Contract Clause Map
 
-`Idea prototype`
+`아이디어 시안 · Idea prototype`
+
+검토한 계약 조항을 조항별 지식 지도로 보여 줍니다.
 
 Turns reviewed contract clauses into a visual knowledge map, grouped clause by clause.
 
-- **Built with:** Single HTML file, D3.js
-- **More prototypes:** [zerosong0613-design](https://github.com/zerosong0613-design)
+- **만든 도구 · Built with:** Single HTML file, D3.js
+- **다른 시안 · More prototypes:** [zerosong0613-design](https://github.com/zerosong0613-design)
 
 ---
 
